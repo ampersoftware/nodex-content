@@ -3,7 +3,7 @@
 
 import { createHash } from 'node:crypto';
 import { readdir, readFile } from 'node:fs/promises';
-import { join, relative } from 'node:path';
+import { join, posix, relative } from 'node:path';
 
 import Ajv from 'ajv/dist/2020.js';
 import { unzipSync } from 'fflate';
@@ -156,7 +156,8 @@ function missingCapabilities(entry, names) {
 }
 
 async function verifyRelease(entry, release) {
-    const problems = [];
+    const files = release.files.map(({ url, path }) => posix.basename(path ?? new URL(url).pathname));
+    const problems = files.filter((name, index) => files.indexOf(name) !== index).map((name) => `has two files called ${name}`);
     const names = [];
 
     for (const { url, sha256, path, skip = [] } of release.files) {
