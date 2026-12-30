@@ -1,4 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: TF2 OnTakeDamage
-provides:
-  - sm-lib:tf_ontakedamage

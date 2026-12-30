@@ -8,11 +8,3 @@ updates:
       github-actions:
         patterns:
           - "*"
-  - package-ecosystem: "bun"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    groups:
-      bun:
-        patterns:
-          - "*"

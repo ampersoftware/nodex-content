@@ -1,5 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: Freak Fortress 2 Rewrite
-asset: New-Install-Package-*.zip
-provides:
-  - sm-lib:freak_fortress_2

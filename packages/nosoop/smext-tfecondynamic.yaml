@@ -1,0 +1,7 @@
+name: TF2 Econ Dynamic
+source_type: github
+source_id: nosoop/smext-tfecondynamic:package
+games:
+  - team_fortress2
+provides:
+  - sm-ext:tf2econdynamic

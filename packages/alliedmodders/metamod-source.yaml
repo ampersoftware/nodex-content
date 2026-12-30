@@ -1,0 +1,4 @@
+source_type: github
+source_id: alliedmodders/metamod-source
+provides:
+  - sm-core:metamod

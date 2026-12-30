@@ -1,0 +1,7 @@
+name: TF2 Utils
+source_type: github
+source_id: nosoop/sm-tfutils
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf2utils

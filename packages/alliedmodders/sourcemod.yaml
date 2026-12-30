@@ -1,0 +1,4 @@
+source_type: github
+source_id: alliedmodders/sourcemod
+provides:
+  - sm-core:sourcemod

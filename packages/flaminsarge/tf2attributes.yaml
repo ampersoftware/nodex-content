@@ -1,0 +1,7 @@
+name: TF2Attributes
+source_type: github
+source_id: flaminsarge/tf2attributes
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf2attributes

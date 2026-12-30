@@ -1,0 +1,7 @@
+name: Freak Fortress 2 Rewrite
+source_type: github
+source_id: batfoxkid/freak-fortress-2-rewrite:new-install-package
+games:
+  - team_fortress2
+provides:
+  - sm-pl:freak_fortress_2

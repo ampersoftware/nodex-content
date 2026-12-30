@@ -1,0 +1,7 @@
+name: TF2 Econ Data
+source_type: github
+source_id: nosoop/sm-tfecondata
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf_econ_data

@@ -1,5 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: TF2 Econ Dynamic
-asset: package.tar.gz
-provides:
-  - sm-ext:tf2econdynamic

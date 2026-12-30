@@ -1,0 +1,10 @@
+name: TF2Items
+description: Items with custom attributes.
+source_type: limetech
+source_id: tf2items
+games:
+  - team_fortress2
+architectures:
+  - x86
+provides:
+  - sm-ext:tf2items

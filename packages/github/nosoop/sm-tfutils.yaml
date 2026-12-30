@@ -1,4 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: TF2 Utils
-provides:
-  - sm-lib:tf2utils

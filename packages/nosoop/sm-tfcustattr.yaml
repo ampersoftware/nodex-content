@@ -1,0 +1,7 @@
+name: TF2 Custom Attributes
+source_type: github
+source_id: nosoop/sm-tfcustattr
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf_custom_attributes

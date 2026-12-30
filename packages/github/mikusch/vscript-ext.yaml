@@ -1,5 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: VScript
-asset: VScript-sm1.12-linux.tar.gz
-provides:
-  - sm-ext:vscript

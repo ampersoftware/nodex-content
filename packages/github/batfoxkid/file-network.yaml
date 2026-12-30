@@ -1,4 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: File Network
-provides:
-  - sm-lib:filenetwork

@@ -1,0 +1,7 @@
+name: REST in Pawn
+source_type: github
+source_id: erikminekus/sm-ripext
+games:
+  - team_fortress2
+provides:
+  - sm-ext:rip

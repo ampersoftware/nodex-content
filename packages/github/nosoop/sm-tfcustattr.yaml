@@ -1,4 +1,0 @@
-# yaml-language-server: $schema=../../../schema/overlay.schema.json
-name: TF2 Custom Attributes
-provides:
-  - sm-lib:tf_custom_attributes

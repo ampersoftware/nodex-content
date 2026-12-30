@@ -1,0 +1,7 @@
+name: TF2 OnTakeDamage
+source_type: github
+source_id: nosoop/sm-tfontakedamage
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf_ontakedamage

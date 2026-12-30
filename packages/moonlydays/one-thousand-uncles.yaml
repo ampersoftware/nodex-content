@@ -1,0 +1,8 @@
+source_type: github
+source_id: moonlydays/one-thousand-uncles
+games:
+  - team_fortress2
+architectures:
+  - x86
+provides:
+  - sm-ext:tf2items
