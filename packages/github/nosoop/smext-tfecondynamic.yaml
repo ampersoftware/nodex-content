@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../../schema/overlay.schema.json
 name: TF2 Econ Dynamic
-# The zip is for Windows, and package-api9 for SourceMod 1.13.
 asset: package.tar.gz
 provides:
   - sm-ext:tf2econdynamic

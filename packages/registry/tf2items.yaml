@@ -5,13 +5,11 @@ description: Lets plugins create and change Team Fortress 2 items, such as weapo
 url: https://github.com/asherkin/TF2Items
 games:
   - team_fortress2
-# The only builds are from 2015, for the 32-bit server.
 architectures:
   - x86
 provides:
   - sm-ext:tf2items
 releases:
-  # The gamedata inside the build is too old for the game. The repository has the current one.
   - version: 1.6.4-279+20260407
     published_at: '2026-04-07'
     files:

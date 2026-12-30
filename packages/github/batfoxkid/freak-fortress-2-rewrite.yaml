@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../../schema/overlay.schema.json
 name: Freak Fortress 2 Rewrite
-# Update-Package lacks the configs and models, which a first installation needs.
 asset: New-Install-Package-*.zip
 provides:
   - sm-lib:freak_fortress_2
