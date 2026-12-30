@@ -21,14 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: oven-sh/setup-bun@v2
         with:
-          python-version: '3.13'
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m unittest discover tests
-      - run: check-jsonschema --schemafile schema/package.schema.json packages/registry/*.yaml
-      - run: check-jsonschema --schemafile schema/overlay.schema.json packages/github/*/*.yaml
-      - run: python scripts/verify.py
+          bun-version-file: package.json
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run verify
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

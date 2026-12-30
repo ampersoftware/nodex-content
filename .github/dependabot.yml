@@ -8,11 +8,11 @@ updates:
       github-actions:
         patterns:
           - "*"
-  - package-ecosystem: "pip"
+  - package-ecosystem: "bun"
     directory: "/"
     schedule:
       interval: "monthly"
     groups:
-      python:
+      bun:
         patterns:
           - "*"

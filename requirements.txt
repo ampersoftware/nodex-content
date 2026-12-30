@@ -1,2 +1,0 @@
-check-jsonschema==0.38.2
-PyYAML==6.0.5

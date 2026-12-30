@@ -49,20 +49,17 @@ The files in [`schema/`](schema) describe every field. Editors with a YAML langu
 
 ## Checks
 
-You need Python 3.10 or later:
+You need [Bun](https://bun.sh) 1.4 or later:
 
 ```shell
-pip install -r requirements.txt
-python scripts/verify.py
+bun install
+bun run verify
 ```
 
-It downloads what the entries link to and compares the hashes. It also checks that the newest GitHub release has what the
-overlay says. Set `GITHUB_TOKEN` if GitHub refuses the requests because there were too many.
+It validates the entries against the schemas, downloads what they link to and compares the hashes. It also checks that
+the newest GitHub release has what the overlay says. Set `GITHUB_TOKEN` if GitHub refuses the requests because there were too many.
 
-Every pull request runs it, and validates the entries against the schemas. Both also run every week, to find links that
-stopped working.
-
-If you change `scripts/verify.py`, run its tests with `python -m unittest discover tests`.
+Every pull request runs it. It also runs every week, to find links that stopped working.
 
 ## Pull requests
 
