@@ -1,2 +1,2 @@
-check-jsonschema==0.38.2
+check-jsonschema==0.40.0
 PyYAML==6.0.5
