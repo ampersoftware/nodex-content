@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../schema/overlay.schema.json
+name: REST in Pawn
+provides:
+  - sm-ext:rip

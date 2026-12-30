@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../../schema/overlay.schema.json
+name: VScript
+# The archives for sm1.13 do not load on SourceMod 1.12.
+asset: VScript-sm1.12-linux.tar.gz
+provides:
+  - sm-ext:vscript
