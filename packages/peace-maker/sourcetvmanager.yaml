@@ -1,0 +1,16 @@
+name: SourceTV Manager
+description: Lets plugins control SourceTV, its recordings and its spectators.
+source_type: github
+source_id: peace-maker/sourcetvmanager
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:sourcetvmanager
+assets:
+  - file: sourcetvmanager-sm1.12-linux-*.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: sourcetvmanager-sm1.13-linux-*.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

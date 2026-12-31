@@ -10,3 +10,6 @@ assets:
   - file: stac.zip
     when:
       sm-core:sourcemod: 1.12.*
+exclude:
+  - extensions/*
+  - gamedata/*.games.txt
