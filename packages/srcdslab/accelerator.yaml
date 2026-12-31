@@ -1,0 +1,16 @@
+name: Accelerator
+description: Records server crashes and uploads them to crash.limetech.org for analysis.
+source_type: github
+source_id: srcdslab/sm-ext-accelerator
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:accelerator
+assets:
+  - file: sm-ext-accelerator-*-linux-sm-1.12.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: sm-ext-accelerator-*-linux-sm-1.13.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*
