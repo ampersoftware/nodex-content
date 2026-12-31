@@ -1,0 +1,8 @@
+name: Roll The Dice
+description: Lets players roll the dice for a random good or bad effect.
+source_type: github
+source_id: phil25/rtd
+games:
+  - team_fortress2
+provides:
+  - sm-pl:rtd

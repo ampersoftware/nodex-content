@@ -1,0 +1,8 @@
+name: Halloween Cosmetic Enabler
+description: Lets players use holiday cosmetics all year.
+source_type: github
+source_id: mikusch/halloweencosmeticenabler
+games:
+  - team_fortress2
+provides:
+  - sm-pl:hwn_cosmetic_enabler

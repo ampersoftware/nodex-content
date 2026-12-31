@@ -1,0 +1,12 @@
+name: NativeVotes
+description: Lets plugins use the vote panel of the game, and moves map votes, nominations and basic votes to it.
+source_type: github
+source_id: sapphonie/sourcemod-nativevotes-updated
+provides:
+  - sm-pl:nativevotes
+  - sm-pl:nativevotes-basecommands
+  - sm-pl:nativevotes_mapchooser
+  - sm-pl:nativevotes_nominations
+  - sm-pl:nativevotes_rockthevote
+assets:
+  - file: nativevotes_sm_1.12.zip

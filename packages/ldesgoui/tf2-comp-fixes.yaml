@@ -1,0 +1,8 @@
+name: TF2 Competitive Fixes
+description: Fixes bugs and adds tweaks for competitive play.
+source_type: github
+source_id: ldesgoui/tf2-comp-fixes
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf2-comp-fixes

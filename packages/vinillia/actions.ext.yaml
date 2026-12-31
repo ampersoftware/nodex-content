@@ -1,0 +1,11 @@
+name: Actions
+description: Lets plugins hook, change and create the actions of NextBots.
+source_type: github
+source_id: vinillia/actions.ext
+games:
+  - team_fortress2
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:actions

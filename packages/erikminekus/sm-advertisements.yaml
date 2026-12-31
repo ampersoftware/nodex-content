@@ -1,0 +1,6 @@
+name: Advertisements
+description: Shows messages to players at a set interval.
+source_type: github
+source_id: erikminekus/sm-advertisements
+provides:
+  - sm-pl:advertisements

@@ -1,0 +1,12 @@
+name: CBaseNPC
+description: Lets plugins create and control custom NPCs.
+source_type: github
+source_id: tf2-dmb/cbasenpc
+games:
+  - team_fortress2
+architectures:
+  - x86
+provides:
+  - sm-ext:cbasenpc
+assets:
+  - file: cbasenpc*_linux.tar.gz

@@ -1,0 +1,16 @@
+name: WebSocket
+description: Lets plugins open WebSocket connections.
+source_type: github
+source_id: projectsky/sm-ext-websocket
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:websocket
+assets:
+  - file: sm-ext-websocket-linux-sm1.12-*.zip
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: sm-ext-websocket-linux-sm1.13-*.zip
+    when:
+      sm-core:sourcemod: 1.13.*

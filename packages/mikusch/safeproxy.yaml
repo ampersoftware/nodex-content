@@ -1,0 +1,16 @@
+name: SafeProxy
+description: Lets plugins send different entity property values to each player.
+source_type: github
+source_id: mikusch/safeproxy
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:safeproxy
+assets:
+  - file: SafeProxy-sm1.12-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: SafeProxy-sm1.13-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

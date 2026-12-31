@@ -1,0 +1,10 @@
+name: Edict Limiter
+description: Prevents the crash when the server runs out of free edicts.
+source_type: github
+source_id: sapphonie/tf2-edict-limiter
+games:
+  - team_fortress2
+provides:
+  - sm-pl:edictlimiter
+exclude:
+  - extensions/*
