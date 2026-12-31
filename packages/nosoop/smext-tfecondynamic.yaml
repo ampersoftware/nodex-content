@@ -1,7 +1,14 @@
 name: TF2 Econ Dynamic
 source_type: github
-source_id: nosoop/smext-tfecondynamic:package
+source_id: nosoop/smext-tfecondynamic
 games:
   - team_fortress2
 provides:
   - sm-ext:tf2econdynamic
+assets:
+  - file: package.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: package-api9.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

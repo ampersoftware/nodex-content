@@ -1,0 +1,12 @@
+name: StAC
+description: Detects, logs and bans cheaters, and blocks common exploits.
+source_type: github
+source_id: sapphonie/stac-tf2
+games:
+  - team_fortress2
+provides:
+  - sm-pl:stac
+assets:
+  - file: stac.zip
+    when:
+      sm-core:sourcemod: 1.12.*

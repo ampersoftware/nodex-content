@@ -1,0 +1,7 @@
+name: Custom Weapons 3 to X
+source_type: github
+source_id: nosoop/sm-tfcw3tox
+games:
+  - team_fortress2
+provides:
+  - sm-pl:cw3tox

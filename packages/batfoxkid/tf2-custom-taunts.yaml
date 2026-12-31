@@ -1,0 +1,12 @@
+name: Custom Taunts
+source_type: github
+source_id: batfoxkid/tf2-custom-taunts
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf2_custom_taunts
+assets:
+  - file: tf2_custom_taunts.smx
+  - file: tf2.tauntem.txt
+  - file: taunts.cfg
+    path: configs/custom_taunts/taunts.cfg

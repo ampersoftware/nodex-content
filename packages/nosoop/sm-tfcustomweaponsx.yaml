@@ -1,0 +1,7 @@
+name: Custom Weapons X
+source_type: github
+source_id: nosoop/sm-tfcustomweaponsx
+games:
+  - team_fortress2
+provides:
+  - sm-pl:cwx

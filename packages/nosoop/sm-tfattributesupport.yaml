@@ -1,0 +1,7 @@
+name: TF2 Attribute Support
+source_type: github
+source_id: nosoop/sm-tfattributesupport
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf2attribute_support

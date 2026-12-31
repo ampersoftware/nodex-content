@@ -1,7 +1,14 @@
 name: VScript
 source_type: github
-source_id: mikusch/vscript-ext:vscript-sm1.12-linux
+source_id: mikusch/vscript-ext
 games:
   - team_fortress2
 provides:
   - sm-ext:vscript
+assets:
+  - file: vscript-sm1.12-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: vscript-sm1.13-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

@@ -1,0 +1,7 @@
+name: TF2 Econ Data Compat
+source_type: github
+source_id: nosoop/sm-tfecondatacompat
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf_econ_data_compat

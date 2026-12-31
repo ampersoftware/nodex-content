@@ -1,0 +1,8 @@
+name: TF2 Voice Spam Patch
+description: Removes the limit on voice commands when tf_max_voice_speak_delay is negative.
+source_type: github
+source_id: nosoop/sm-tfvoicespampatch
+games:
+  - team_fortress2
+provides:
+  - sm-pl:tf_enable_voice_spam

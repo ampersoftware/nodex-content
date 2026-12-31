@@ -1,0 +1,18 @@
+name: TF2Items
+description: Items with custom attributes.
+source_type: github
+source_id: voided/sm-tf2items
+games:
+  - team_fortress2
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:tf2items
+assets:
+  - file: tf2items-*-sm1.12-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: tf2items-*-sm1.13-linux.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

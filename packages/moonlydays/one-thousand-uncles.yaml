@@ -5,4 +5,4 @@ games:
 architectures:
   - x86
 provides:
-  - sm-ext:tf2items
+  - sm-pl:tf_engipve

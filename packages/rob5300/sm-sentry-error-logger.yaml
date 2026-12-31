@@ -1,0 +1,13 @@
+name: Sentry Error Logger
+source_type: github
+source_id: rob5300/sm-sentry-error-logger
+games:
+  - team_fortress2
+architectures:
+  - x86
+provides:
+  - sm-ext:ctferrorlogger
+assets:
+  - file: ctferrorlogger.ext.so
+    when:
+      sm-core:sourcemod: 1.12.*

@@ -1,0 +1,14 @@
+name: Source Scramble
+source_type: github
+source_id: nosoop/smext-sourcescramble
+games:
+  - team_fortress2
+provides:
+  - sm-ext:sourcescramble
+assets:
+  - file: package.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: package-api9.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*
