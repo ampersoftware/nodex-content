@@ -1,0 +1,8 @@
+name: Nodex
+description: Reports game events and the live world to the Nodex agent.
+source_type: github
+source_id: ampersoftware/nodex-plugins
+provides:
+  - sm-pl:nodex
+assets:
+  - file: nodex-sourcemod-*.zip
