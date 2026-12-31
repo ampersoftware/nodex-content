@@ -1,0 +1,10 @@
+name: Chat Processor
+description: Lets plugins change the names and messages of players in chat.
+source_type: github
+source_id: drixevel-archive/chat-processor
+provides:
+  - sm-pl:chat-processor
+assets:
+  - file: chat-processor.smx
+  - file: chat_processor.cfg
+    path: configs/chat_processor.cfg

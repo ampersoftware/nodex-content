@@ -1,0 +1,11 @@
+name: Connect
+description: Lets plugins check, change and reject players while they connect.
+source_type: limetech
+source_id: connect
+games:
+  - team_fortress2
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:connect

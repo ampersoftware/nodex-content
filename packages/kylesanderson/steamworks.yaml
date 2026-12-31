@@ -1,0 +1,10 @@
+name: SteamWorks
+description: Gives plugins access to Steam, such as HTTP requests, group checks and player stats.
+source_type: github
+source_id: kylesanderson/steamworks
+architectures:
+  - x86
+provides:
+  - sm-ext:steamworks
+assets:
+  - file: package-lin.tgz

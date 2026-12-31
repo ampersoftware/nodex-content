@@ -1,0 +1,10 @@
+name: Jansson
+description: Lets plugins read and write JSON.
+source_type: github
+source_id: rejchev/sm-jansson
+architectures:
+  - x86
+provides:
+  - sm-ext:jansson
+assets:
+  - file: jansson-ubuntu-latest-*.zip

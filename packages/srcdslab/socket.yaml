@@ -1,0 +1,16 @@
+name: Socket
+description: Lets plugins open TCP and UDP connections.
+source_type: github
+source_id: srcdslab/sm-ext-socket
+architectures:
+  - x86
+  - x64
+provides:
+  - sm-ext:socket
+assets:
+  - file: sm-ext-socket-ubuntu-*-sm-1.12-*.tar.gz
+    when:
+      sm-core:sourcemod: 1.12.*
+  - file: sm-ext-socket-ubuntu-*-sm-1.13-*.tar.gz
+    when:
+      sm-core:sourcemod: 1.13.*

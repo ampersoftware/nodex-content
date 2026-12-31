@@ -1,0 +1,13 @@
+name: SourceBans++
+description: Shares bans, mutes and admins between servers. Needs a database and the SourceBans++ web panel.
+source_type: github
+source_id: sbpp/sourcebans-pp
+provides:
+  - sm-pl:sbpp_main
+  - sm-pl:sbpp_admcfg
+  - sm-pl:sbpp_checker
+  - sm-pl:sbpp_comms
+  - sm-pl:sbpp_report
+  - sm-pl:sbpp_sleuth
+assets:
+  - file: sourcebans-pp-*.plugin-only.tar.gz

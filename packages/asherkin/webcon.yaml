@@ -1,0 +1,9 @@
+name: Webcon
+description: Lets plugins serve web pages on the port of the game server.
+source_type: limetech
+source_id: webcon
+architectures:
+  - x86
+provides:
+  - sm-ext:webcon
+  - sm-ext:conplex
